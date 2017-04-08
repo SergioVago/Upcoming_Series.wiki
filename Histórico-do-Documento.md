@@ -1,4 +1,4 @@
-Responsável - Modificação - Data da Modificação
+# Responsável - Modificação - Data da Modificação
 #
 Criscia de O. Souza - Início do texto - 31/03/2017
 #
